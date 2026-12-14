@@ -4,7 +4,7 @@
 
 <a href="https://www.linkedin.com/in/shivam-dwivedi-27661a395"><img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:shivamdwivedicse20919@gmail.com"><img src="https://img.shields.io/badge/shivamdwivedicse20919@gmail.com-000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="PORTFOLIO_URL_HERE"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN_THE_3D_SITE-fff?style=for-the-badge&logo=threedotjs&logoColor=black" alt="Portfolio"></a>
+<a href="https://shivamdwivedicse.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN_THE_3D_SITE-fff?style=for-the-badge&logo=threedotjs&logoColor=black" alt="Portfolio"></a>
 
 <img src="assets/terminal.svg" alt="terminal" width="100%">
 
