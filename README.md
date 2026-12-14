@@ -12,7 +12,7 @@
 
 </div>
 
-## `// built by hand, live on the web`
+##  Built by hand, live on the web
 
 | Project | What it does | Proof |
 |:--|:--|:--|
@@ -24,7 +24,7 @@
 | **[NYC Airbnb Room Type](https://github.com/shivamdwivedicse/NYC-Airbnb-Room-Type-Predictor)** | Multi-class classification | [live](https://nyc-airbnb-room-type-predictor-1-unp5.onrender.com) |
 | **[Emotion Prediction](https://github.com/shivamdwivedicse/Emotion_Prediction)** | BiGRU deep learning for text | [live](https://emotion-prediction-o3rn.onrender.com/) |
 
-## `// hackathons`
+## Hackathons
 
 | Project | Event |
 |:--|:--|
@@ -35,7 +35,7 @@
 | **[Moonbase Commander](https://github.com/shivamdwivedicse/Moonbase-commander)** · [live](https://shivamdwivedicse.github.io/Moonbase-commander/) | NASA Space Apps, Lucknow |
 | **[Sketch2Shape AI](https://github.com/shivamdwivedicse/sketch2shape-ai)** | TechZephyr 4.0, IIT Bhubaneswar |
 
-## `// experience`
+## Experience
 
 - **Zidio Development**, Data Science Intern (Jun to Aug 2026): demand forecasting (7.41% MAPE), healthcare risk predictor on 132 symptoms and 41 diseases with SHAP, GenAI mood chatbot with LangChain and LangGraph.
 - **ShadowFox**, Data Science Intern (Jul 2026): ticket routing on 28.6K multilingual tickets, 10+ models compared, served with FastAPI.
